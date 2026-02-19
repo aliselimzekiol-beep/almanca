@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almanca Öğren - German Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🇩🇪 Almanca Öğren</h1>
+            <p class="subtitle">German Learning Platform</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <button class="nav-btn active" data-section="flashcards">Kartlar</button>
+            <button class="nav-btn" data-section="quiz">Quiz</button>
+            <button class="nav-btn" data-section="phrases">Kalıplar</button>
+            <button class="nav-btn" data-section="grammar">Dilbilgisi</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Flashcards Section -->
+        <section id="flashcards" class="section active">
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front">
+                            <span class="german-word" id="german-word">Hallo</span>
+                            <span class="pronunciation">[ˈhalo]</span>
+                        </div>
+                        <div class="flashcard-back">
+                            <span class="turkish-word" id="turkish-word">Merhaba</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flashcard-controls">
+                    <button class="control-btn" id="prev-btn">◀ Önceki</button>
+                    <button class="control-btn flip-btn" id="flip-btn">Çevir</button>
+                    <button class="control-btn" id="next-btn">Sonraki ▶</button>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p class="card-counter"><span id="current-card">1</span> / <span id="total-cards">20</span></p>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h2>Kelime Quiz'i</h2>
+                    <div class="quiz-stats">
+                        <span>Doğru: <strong id="correct-count">0</strong></span>
+                        <span>Yanlış: <strong id="wrong-count">0</strong></span>
+                    </div>
+                </div>
+                <div class="quiz-question">
+                    <p class="question-text" id="quiz-question">Aşağıdaki Almanca kelimenin Türkçe anlamı nedir?</p>
+                    <p class="quiz-word" id="quiz-word">Hallo</p>
+                </div>
+                <div class="quiz-options" id="quiz-options">
+                    <button class="quiz-option" data-answer="Merhaba">Merhaba</button>
+                    <button class="quiz-option" data-answer="Hoşçakal">Hoşçakal</button>
+                    <button class="quiz-option" data-answer="Teşekkürler">Teşekkürler</button>
+                    <button class="quiz-option" data-answer="Lütfen">Lütfen</button>
+                </div>
+                <div class="quiz-result" id="quiz-result">
+                    <p></p>
+                </div>
+                <button class="control-btn next-question-btn" id="next-question-btn">Sonraki Soru</button>
+            </div>
+        </section>
+
+        <!-- Phrases Section -->
+        <section id="phrases" class="section">
+            <div class="phrases-container">
+                <h2>Günlük Kalıplar</h2>
+                <div class="phrases-grid" id="phrases-grid">
+                    <!-- Phrases will be added here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Grammar Section -->
+        <section id="grammar" class="section">
+            <div class="grammar-container">
+                <h2>Dilbilgisi Kuralları</h2>
+                <div class="grammar-cards" id="grammar-cards">
+                    <!-- Grammar cards will be added here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Almanca Öğrenme Platformu © 2026</p>
+            <p class="motivational-text">"Bir dil yeni bir ruh kazandırır."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
